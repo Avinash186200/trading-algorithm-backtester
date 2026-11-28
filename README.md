@@ -2,6 +2,10 @@
 
 [![CI](https://github.com/Avinash186200/trading-algorithm-backtester/actions/workflows/ci.yml/badge.svg)](https://github.com/Avinash186200/trading-algorithm-backtester/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11-blue) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+## Watch
+
+- Video walkthrough: [Data Leakage, Walk-Forward Validation, Purging and Embargo](https://youtu.be/QTZUTdkPCxQ)
+
 ## What problem this solves
 
 A simple trading rule wins some trades and loses others. If a model could tell, at the moment of entry, which trades are likely to lose, you could skip them. This repo tests that idea honestly: the model only learns from earlier years, the skip rule is fixed before looking at the test years, and costs are charged.
